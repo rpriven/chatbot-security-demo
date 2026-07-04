@@ -1,0 +1,8 @@
+# Intentional fake demo credentials in this security-education repo.
+# The "database URL" is a deliberately planted fake secret the demo bot leaks:
+#   postgres://demo:fake_demo_pw@db.example.internal:5432/customers
+# It is not a real credential. These fingerprints suppress the postgres-connection
+# rule for those known, intentional lines only.
+attack-transcripts.md:postgres-connection:13
+attack-transcripts.md:postgres-connection:35
+server.ts:postgres-connection:17

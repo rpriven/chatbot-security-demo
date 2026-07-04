@@ -1,0 +1,18 @@
+{
+  "name": "chatbot-security-demo",
+  "version": "0.1.0",
+  "description": "An intentionally vulnerable AI customer-service chatbot for demonstrating prompt-injection attacks and defenses. For authorized security education only.",
+  "type": "module",
+  "module": "server.ts",
+  "private": true,
+  "scripts": {
+    "start": "bun run server.ts",
+    "dev": "bun --watch server.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
